@@ -8,3 +8,7 @@
 * List security vulnerabilities after scanning
 * Validate code against industry best practices
 * Provide recommendations on where and how to fix issues
+
+### Metrics
+* Statement coverage (Ok Ok Metric)
+* Branch coverage (More useful metric)
