@@ -1,4 +1,5 @@
 #### Objective of Code Coverage:
+* Gives confidence to make release decisions 
 * To satisfy stakeholders. 
 * To normalize team behavior. 
 * To keep yourself honest.
