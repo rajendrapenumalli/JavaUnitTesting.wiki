@@ -10,5 +10,5 @@
 * Provide recommendations on where and how to fix issues
 
 ### Metrics
-* Statement coverage (Ok Ok Metric)
-* Branch coverage (More useful metric)
+* Statement coverage (It is a weaker metric)
+* Branch coverage (More useful metric): Need to test across a comprehensive set of inputs
