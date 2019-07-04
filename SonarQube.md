@@ -2,7 +2,7 @@ SonarQube
 
 * Plugins
 * Rules
-* QualityProfiles
-    Default
+* QualityProfiles:
+    Default,
     Custom
 * Quality Gates
