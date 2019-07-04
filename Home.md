@@ -10,8 +10,9 @@
 * Provide recommendations on where and how to fix issues
 
 ### Metrics
-* Statement coverage (It is a weaker metric)
-* Branch coverage (More useful metric): Need to test across a comprehensive set of inputs
+* Statement coverage ( weak indicator)
+* Branch coverage ( much better indicator): Need to test across a comprehensive set of inputs
+##### Example Required
 
 
 ### Referemnces:
