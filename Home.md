@@ -31,7 +31,11 @@ public int getNameLength(boolean isCoolUser) {
 If we call this method with isCoolUser set to true, you get 100% statement coverage. Sounds good? NOPE, there's going to be a null pointer if you call with false. However, you have 50% branch coverage in the first case
 
 
+#### Coverage Gives
+* Confidence
 
+#### Practical sense we have set 
+* Thresholds 
 
 
 
