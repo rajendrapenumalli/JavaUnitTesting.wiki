@@ -12,3 +12,7 @@
 ### Metrics
 * Statement coverage (It is a weaker metric)
 * Branch coverage (More useful metric): Need to test across a comprehensive set of inputs
+
+
+### Referemnces:
+* https://stackoverflow.com/questions/90002/what-is-a-reasonable-code-coverage-for-unit-tests-and-why
