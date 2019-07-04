@@ -1,1 +1,10 @@
-Welcome to the JavaUnitTestingNotes wiki!
+#### Objective of Code Coverage:
+* To satisfy stakeholders. 
+* To normalize team behavior. 
+* To keep yourself honest.
+
+#### To qualify as a static code analysis system, a product must:
+* Scan code without executing that code
+* List security vulnerabilities after scanning
+* Validate code against industry best practices
+* Provide recommendations on where and how to fix issues
